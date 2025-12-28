@@ -1,0 +1,95 @@
+.Container {
+  width: 360px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.Container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-field {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.input-field input {
+  padding: 8px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #28a745;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-button:hover {
+  background: #1d7a31;
+}
+
+.add-icon {
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #f8f8f8;
+  padding: 8px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.actions svg:first-child {
+  color: #ff9800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actions svg:first-child:hover {
+  transform: scale(1.1);
+  color: #e08800;
+}
+
+.actions svg:last-child {
+  color: #ff3b3b;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.actions svg:last-child:hover {
+  transform: scale(1.1);
+  color: #d62828;
+}
